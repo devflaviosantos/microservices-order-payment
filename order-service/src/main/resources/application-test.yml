@@ -1,0 +1,16 @@
+# src/test/resources/application-test.yml
+spring:
+  jpa:
+    show-sql: true
+  flyway:
+    enabled: true
+
+logging:
+  level:
+    com.example.order: DEBUG
+    org.springframework.amqp: DEBUG
+
+management:
+  tracing:
+    sampling:
+      probability: 0.0    # desliga tracing nos testes
